@@ -1,0 +1,24 @@
+1- Node.js Event Loop it's how node beign non-blocking by handling asynchronounce asynchronous
+ operations without blocking the whole app
+
+
+2 - libuv : a library stored in nodejs used to handle asynchronounce operations
+
+3 - by using V8 javascript engine and libuv 
+
+4 - Call Stack: Executes code line by line.
+
+Event Queue: Holds callbacks to be executed
+
+Event Loop: Checks if the Call Stack is empty and moves callbacks from the queues to the Call Stack
+ for execution.
+
+ 5 - Thread pool is a virtual thread provided by libuv to work with the single main thread 
+ to maintain heavy work 
+  it's default size is : 4threads 
+  we can set it up in terminal 
+
+  6 - nodejs handles blocking code by waiting until the operation finishes before executing
+   the next code.
+   non-blocking code allows Node.js to continue executing other tasks while the operation
+    runs asynchronously.
